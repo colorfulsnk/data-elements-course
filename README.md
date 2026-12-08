@@ -99,8 +99,8 @@
 
 <table>
 <tr>
-<td align="center"><img src="images/textbook-data-economy.png" width="170"><br><b>The Data Economy: Tools and Applications</b><br>Isaac Baley & Laura Veldkamp<br>Princeton University Press, 2025</td>
-<td align="center"><img src="images/textbook-big-data.png" width="170"><br><b>《大数据分析：Python实践与大型语言模型应用》</b><br>谢佳松 主编，刘娟 副主编<br>东北财经大学出版社, 2026</td>
+<td align="center"><img src="https://raw.githubusercontent.com/colorfulsnk/data-elements-course/main/images/textbook-data-economy.png" width="170"><br><b>The Data Economy: Tools and Applications</b><br>Isaac Baley & Laura Veldkamp<br>Princeton University Press, 2025</td>
+<td align="center"><img src="https://raw.githubusercontent.com/colorfulsnk/data-elements-course/main/images/textbook-big-data.png" width="170"><br><b>《大数据分析：Python实践与大型语言模型应用》</b><br>谢佳松 主编，刘娟 副主编<br>东北财经大学出版社, 2026</td>
 </tr>
 </table>
 
