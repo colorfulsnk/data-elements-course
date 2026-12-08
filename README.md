@@ -104,13 +104,34 @@
 </tr>
 </table>
 
-**参考文献（节选）**
+**参考文献（按主题分组，均为课程课件引用文献）**
 
-- 李兆睿、许志伟（2024)《数据、生产与宏观经济：一个具有企业数字化的一般均衡理论》，《管理世界》
-- Beraja, M., Yang, D., & Yuchtman, N. (2023). Data-intensive Innovation and the State, *Review of Economic Studies*.
-- Veldkamp, L. & Chung, C. (2024). Data and the Aggregate Economy, *Journal of Economic Literature*.
-- Farboodi, M. & Veldkamp, L. (2023). Data and Markets, *Annual Review of Economics*.
+*数据与总量经济 / 数据估值*
 
+- Veldkamp, L., & Chung, C. (2024). Data and the Aggregate Economy. *Journal of Economic Literature*, 62(2), 458–484.
+- Farboodi, M., & Veldkamp, L. (2023). Data and Markets. *Annual Review of Economics*, 15, 23–40.
+- Veldkamp, L. (2023). Valuing Data as an Asset. *Review of Finance*, 27(5), 1545–1562.
+- Jones, C. I., & Tonetti, C. (2020). Nonrivalry and the Economics of Data. *American Economic Review*, 110(9), 2819–2858.
+
+*数据、企业与金融市场*
+
+- Farboodi, M., Singal, D., Veldkamp, L., & Venkateswaran, V. (2025). Valuing Financial Data. *Review of Financial Studies*, 38(3), 938–980.
+- Farboodi, M., Matray, A., Veldkamp, L., & Venkateswaran, V. (2022). Where Has All the Data Gone? *Review of Financial Studies*, 35(7), 3101–3138.
+- Begenau, J., Farboodi, M., & Veldkamp, L. (2018). Big Data in Finance and the Growth of Large Firms. *Journal of Monetary Economics*, 97, 71–87.
+- Farboodi, M., Mihet, R., Philippon, T., et al. (2019). Big Data and Firm Dynamics. *AEA Papers and Proceedings*, 109, 38–42.
+
+*数据市场、隐私与政策*
+
+- Acemoglu, D., Makhdoumi, A., Malekian, A., & Ozdaglar, A. (2022). Too Much Data: Prices and Inefficiencies in Data Markets. *AEJ: Microeconomics*, 14(4), 218–256.
+- 李兆睿、许志伟（2024）《数据、生产与宏观经济：一个具有企业数字化的一般均衡理论》，《管理世界》。
+
+*数据驱动创新（前沿文献）*
+
+- Beraja, M., Yang, D. Y., & Yuchtman, N. (2023). Data-intensive Innovation and the State: Evidence from AI Firms in China. *Review of Economic Studies*, 90(4), 1701–1723.
+- Kohlhas, A., & Asriyan, V. (2025). The Macroeconomics of Data: Scale, Product Choice, and Pricing in the Information Age. BSE Working Paper 1486 / UPF Economics Working Paper 1904.
+- 谢佳松、樊嘉诚、林建浩（2025）《信息摩擦、公共数据与企业创新边界》，《经济研究》第11期，51–73。
+
+> 以上文献卷期与页码均经 DOI / RePEc / 期刊官网逐条核对。
 ---
 
 ## 使用说明
